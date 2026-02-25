@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kệ Sách Leo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="kesachleo.jpg" alt="Kệ Sách Leo">
+    </div>
+    <nav class="menu">
+        <a href="trangchu.html"> Trang chủ</a>
+        <a href="lichsu.html"> Sách Lịch Sử</a>
+        <a href="trinhtham.html"> Sách Trinh Thám</a> 
+        <a href="sachthieunhi.html"> Sách Thiếu Nhi</a>
+        <a href="form.html">Mua Hàng</a>
+    </nav>
+</header>
+<div class="order-form">
+    <h2>Đăng ký thông tin khách hàng</h2>
+
+    <form action="#" method="post">
+        <label>Họ và tên</label>
+        <input type="text" name="hovaten" required>
+
+        <label>Số điện thoại</label>
+        <input type="tel" name="sodienthoai" required>
+
+        <label>Email</label>
+        <input type="email" name="email">
+
+        <label>Địa chỉ giao hàng</label>
+        <textarea name="address" rows="3" required></textarea>
+
+        <label>Tên sách</label>
+        <input type="text" name="book_name" required>
+
+        <label>Số lượng</label>
+        <input type="number" name="quantity" min="1" value="1">
+
+        <label>Ghi chú</label>
+        <textarea name="note" rows="3"></textarea>
+
+        <button type="submit">Gửi đơn hàng</button>
+    </form>
+</div>
+<footer class="contact-footer">
+    <div class="footer-container">
+        <h3 class="footer-title">THÔNG TIN LIÊN HỆ</h3>
+        <div class="footer-line"></div> <div class="footer-content">
+            <p><strong>Nhóm:</strong> Leo</p>
+            <p><strong>Thành viên:</strong> Nguyễn Phạm Đăng Minh, Nguyễn Hữu Huy Hoàng, Võ Đào Kim Thanh</p>
+            <p><strong>SĐT:</strong> 0999999999</p>
+            <p><strong>Địa chỉ:</strong> 39 Đường số 06, KDC Phú Gia, Ấp 02, xã Phú Xuân, huyện Nhà Bè, TP. Hồ Chí Minh</p>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        © 2026 Bến Sách Leo
+    </div>
+</footer>
+</body>
+</html>

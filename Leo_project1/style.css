@@ -1,0 +1,421 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo img {
+    height: 80px;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff9800;
+}
+
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, orange, lightblue);
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+    color: #555;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+}
+book-card{
+	text-align: justify;
+}
+.sachnoibat {
+    display: flex;
+    gap: 40px;       
+    justify-content: center;
+    align-items: flex-start;
+    margin: 40px 0;
+}
+
+.sachnoibat img {
+    max-lines: 280px;
+    width: 300px;      
+   height: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.sachnoibat .hoangtube1 { height:350px}
+
+
+
+
+
+
+body {
+    font-family: Segoe UI, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.thanh-dau-trang {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.bieu-tuong-logo img { height: 80px; }
+.thanh-danh-muc a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.thanh-danh-muc a:hover {
+    color: #ff9800;}
+
+
+/* Bố cục sản phẩm - Tạo hiệu ứng khối */
+.khung-san-pham {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 50px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.03); /* Tạo chiều sâu cho khung chính */
+}
+
+.cot-trai-anh { flex: 1; }
+.cot-trai-anh img { 
+    width: 100%; 
+    border: 1px solid #f0f0f0; 
+    border-radius: 8px; 
+    transition: 0.4s;
+}
+.cot-trai-anh img:hover { 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+}
+
+.cot-phai-noi-dung { flex: 1.5; }
+
+/* Chi tiết văn bản */
+.tieu-de-sach { 
+    font-size: 26px; 
+    font-weight: bold; 
+    line-height: 1.3; 
+    margin: 0 0 15px 0;
+    color: #1a1a1a;
+}
+.thong-tin-phu { font-size: 14px; color: #777; margin-bottom: 8px; }
+.thong-tin-phu a { color: #ff9800; text-decoration: none; font-weight: 600; }
+.con-hang { color: #2ecc71; font-weight: 600; } /* Màu xanh lá cho "Còn hàng" nhìn uy tín hơn */
+.ma-san-pham { font-size: 13px; color: #999; margin-bottom: 25px; }
+
+/* Giá và nút - Màu sắc đồng bộ hơn */
+.hop-gia-tien {
+    background-color: #fff9f0; /* Nền vàng cam cực nhạt */
+    padding: 20px 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-left: 5px solid #ff9800; /* Nhấn nhá bên cạnh */
+}
+.gia-ban { 
+    font-size: 32px; 
+    font-weight: 800; 
+    color: #ff9800; 
+}
+
+.vung-so-luong { margin-bottom: 30px; }
+.vung-so-luong label { font-weight: 600; color: #555; }
+.nut-tang-giam { margin-top: 10px; }
+.nut-tang-giam button { 
+    width: 35px; height: 35px; 
+    border: 1px solid #ddd; 
+    background: #fff; 
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.2s;
+}
+.nut-tang-giam button:hover { background: #ff9800; color: #fff; border-color: #ff9800; }
+.nut-tang-giam input { 
+    width: 60px; height: 35px; 
+    text-align: center; 
+    border: 1px solid #ddd; 
+    border-left: none; border-right: none; 
+    font-weight: bold;
+}
+
+/* Nhóm nút bấm - Chỉnh lại màu cho nổi bật */
+.nhom-nut-bam { display: flex; gap: 15px; }
+.nut-them-gio, .nut-mua-ngay {
+    flex: 1;
+    padding: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nut-them-gio {  
+    color: #ff9800; 
+    border: 2px solid #ff9800; 
+    background: transparent;
+}
+.nut-them-gio:hover { background: #fff4e5; }
+
+.nut-mua-ngay {  
+    color: #fff; 
+    background: #ff9800; /* Nền cam nổi bật */
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+}
+.nut-mua-ngay:hover { 
+    background: #e68a00; 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+}
+
+.mo-ta-chi-tiet { 
+    margin-top: 40px; 
+    border-top: 1px solid #eee; 
+    padding-top: 25px; 
+}
+.mo-ta-chi-tiet h5 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff9800;
+}
+.mo-ta-chi-tiet p {
+    line-height: 1.7;
+    color: #555;
+    text-align: justify;
+}
+
+
+/* Tổng thể trang */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo img {
+    height: 80px;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff9800;
+}
+
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+    color: #555;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+}
+
+/* Khu vực trưng bày sách - QUAN TRỌNG NHẤT */
+.sachnoibat {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.book-card {
+    display: grid;
+    /* Tự động chia thành 4 cột, mỗi cột bằng nhau */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; /* Khoảng cách giữa các cuốn sách */
+}
+
+/* Từng khung bao quanh ảnh sách */
+.book-card a {
+    display: block;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+/* Hiệu ứng khi di chuột vào cuốn sách */
+.book-card a:hover {
+    transform: translateY(-8px); /* Nhấc nhẹ sách lên */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Căn chỉnh kích thước ảnh bìa sách */
+.book-card img {
+    width: 100%;
+    height: 350px; /* Cố định chiều cao để kệ sách trông đều nhau */
+    object-fit: cover; /* Cắt ảnh vừa khung mà không bị bóp méo */
+    border-radius: 4px;
+}
+
+/* Responsive: Trên máy tính bảng hiện 2 cột, điện thoại 1 cột */
+@media (max-width: 992px) {
+    .book-card { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 576px) {
+    .book-card { grid-template-columns: 1fr; }
+}
+
+.contact-footer {
+    background-color: #3e3a35; /* Màu nâu đậm giống ảnh bạn gửi */
+    color: #f4f1ea; /* Màu chữ trắng kem để dịu mắt hơn */
+    padding: 40px 0 0 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 30px 20px;
+}
+
+.footer-title {
+    color: #d4a373; /* Màu nâu vàng làm điểm nhấn */
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+}
+
+/* Sửa lỗi đường kẻ bị nhảy vào giữa */
+.footer-line {
+    width: 80px;
+    height: 3px;
+    background-color: #d4a373;
+    margin: 0 0 20px 0; /* Căn lề trái, không dùng auto để tránh bị vào giữa */
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* Phần bản quyền ở dưới cùng */
+.footer-copyright {
+    background-color: #2b2824; /* Nâu tối hơn cho chân đế */
+    text-align: right;
+    padding: 15px 50px;
+    font-size: 14px;
+    border-top: 1px solid #4a453f;
+}
+.order-form {
+   width: 400px;
+   margin: 40px auto;
+   background: #fff;
+   padding: 20px;
+   border-radius: 8px;
+}
+        .order-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .order-form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .order-form input,
+        .order-form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        .order-form button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background: #28a745;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .order-form button:hover {
+            background: #218838;
+        }
